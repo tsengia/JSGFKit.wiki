@@ -3,7 +3,7 @@
  A Java library for programmically creating JSGF grammars.
 
 JSGF stands for:<br />
-**JS**peech<br />
+**J**ava**S**peech<br />
 **G**rammar<br />
 **F**ormat<br /><br />
 Specifications: http://www.w3.org/TR/jsgf/
